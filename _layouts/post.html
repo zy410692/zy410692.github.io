@@ -1,0 +1,62 @@
+---
+layout: default
+---
+<main class="wrap">
+  <article class="article">
+    <a class="back-link" href="{{ '/' | relative_url }}">← 返回文章列表</a>
+
+    <div class="article-meta">
+      <span class="cat-badge">{{ page.category | default: '其他' }}</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time>
+    </div>
+
+    <h1 class="article-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="article-lead">{{ page.summary }}</p>{% endif %}
+
+    {% if page.tags %}
+    <div class="article-tags">
+      {% for tag in page.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="article-body">
+      {{ content }}
+    </div>
+
+    <nav class="post-nav" aria-label="上下篇">
+      {% if page.previous.url %}
+      <a class="post-nav-item" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">← 上一篇</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+      </a>
+      {% else %}<span class="post-nav-item is-placeholder"></span>{% endif %}
+
+      {% if page.next.url %}
+      <a class="post-nav-item align-right" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-label">下一篇 →</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+      {% else %}<span class="post-nav-item is-placeholder"></span>{% endif %}
+    </nav>
+
+    <section id="comments" aria-label="评论">
+      <h2>评论</h2>
+      <script src="https://giscus.app/client.js"
+        data-repo="zy410692/zy410692.github.io"
+        data-repo-id="R_kgDOHVcI9A"
+        data-category="General"
+        data-category-id="DIC_kwDOHVcI9M4DMoL8"
+        data-mapping="specific"
+        data-term="{{ page.url }}"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="1"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async></script>
+    </section>
+  </article>
+</main>

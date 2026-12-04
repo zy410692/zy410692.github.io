@@ -1,0 +1,14 @@
+title: 码栈研说
+description: AI 时代的运维开发手记，关注 Eval、LLM 可观测性与成本治理。
+url: https://zy410692.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+permalink: /posts/:year/:month/:day/:title.html
+exclude:
+  - README.md

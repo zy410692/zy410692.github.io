@@ -1,59 +1,54 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>码栈研说 · AI 时代运维开发手记</title>
-  <meta name="description" content="关注 Eval、LLM 可观测性与成本治理，把不确定的模型行为变成可度量、可追踪、可优化的工程问题。">
-  <link rel="stylesheet" href="site.css?v=20261204d">
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html">码栈研说<span class="brand-dot">.</span></a>
-      <nav class="nav" id="nav"></nav>
+---
+layout: default
+title: 码栈研说
+---
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-eyebrow">AI 时代的运维开发手记</div>
+    <h1 class="hero-title">把不确定的模型行为，<br>变成可度量的工程问题。</h1>
+    <p class="hero-lede">{{ site.description }}</p>
+    <div class="hero-topics">
+      <span>Eval 评估</span>
+      <span>LLM 可观测性</span>
+      <span>成本治理</span>
+      <span>Agent 工程</span>
     </div>
-  </header>
+  </section>
 
-  <main class="wrap">
-    <section class="hero">
-      <div class="hero-eyebrow">AI 时代的运维开发手记</div>
-      <h1 class="hero-title">把不确定的模型行为，<br>变成可度量的工程问题。</h1>
-      <p class="hero-lede" id="hero-lede"></p>
-      <div class="hero-topics">
-        <span>Eval 评估</span>
-        <span>LLM 可观测性</span>
-        <span>成本治理</span>
-        <span>Agent 工程</span>
-      </div>
-    </section>
-
-    <section class="posts-section" aria-label="文章列表">
-      <div class="section-head">
-        <h2 class="section-title">文章</h2>
-        <span class="post-count" id="post-count"></span>
-      </div>
-      <div class="filters">
-        <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="按分类筛选"></div>
-        <label class="search-wrap" for="post-search">
-          <input id="post-search" type="search" enterkeyhint="search" autocomplete="off"
-            placeholder="搜标题、标签或关键词" aria-label="搜索文章" />
-        </label>
-      </div>
-      <p id="search-hint" class="search-hint" hidden></p>
-      <div id="post-list" class="post-grid"></div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>码栈研说 · 写下来，才算真的想清楚。</p>
-      <p class="footer-sub"><a href="https://github.com/zy410692" target="_blank" rel="noopener">GitHub</a></p>
+  <section class="posts-section" aria-label="文章列表">
+    <div class="section-head">
+      <h2 class="section-title">文章</h2>
+      <span class="post-count" id="post-count">共 {{ site.posts | size }} 篇</span>
     </div>
-  </footer>
+    <div class="filters">
+      <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="按分类筛选"></div>
+      <label class="search-wrap" for="post-search">
+        <input id="post-search" type="search" enterkeyhint="search" autocomplete="off"
+          placeholder="搜标题、标签或关键词" aria-label="搜索文章" />
+      </label>
+    </div>
+    <p id="search-hint" class="search-hint" hidden></p>
+    <div id="post-list" class="post-grid">
+      {% for post in site.posts %}
+      <a class="post-card" href="{{ post.url | relative_url }}"
+         data-category="{{ post.category | default: '其他' }}"
+         data-search="{{ post.title | append: ' ' | append: post.summary | append: ' ' | append: post.tags | join: ' ' | downcase }}">
+        <div class="card-meta">
+          <span class="cat-badge">{{ post.category | default: '其他' }}</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+        </div>
+        <h3 class="card-title">{{ post.title }}</h3>
+        {% if post.summary %}<p class="card-summary">{{ post.summary }}</p>{% endif %}
+        {% if post.tags %}
+        <div class="card-tags">{% for tag in post.tags %}<span class="chip">{{ tag }}</span>{% endfor %}</div>
+        {% endif %}
+      </a>
+      {% endfor %}
+      {% if site.posts.size == 0 %}
+      <p class="empty" style="grid-column:1/-1;">文章正在整理中，稍后更新。</p>
+      {% endif %}
+    </div>
+  </section>
+</main>
 
-  <script src="posts.js?v=20261204d"></script>
-  <script src="ui.js?v=20261204d"></script>
-  <script src="list.js?v=20261204d"></script>
-</body>
-</html>
+<script src="{{ '/list.js' | relative_url }}"></script>

@@ -307,6 +307,35 @@ a { color: inherit; text-decoration: none; }
   white-space: pre;
 }
 
+/* Jekyll / rouge 生成的代码块（markdown 文章） */
+.article-body .highlighter-rouge {
+  background: var(--code-bg);
+  border-radius: 10px;
+  margin: 22px 0 26px;
+  overflow-x: auto;
+}
+.article-body .highlighter-rouge .highlight pre {
+  margin: 0;
+  padding: 16px 18px;
+  background: transparent;
+}
+.article-body .highlighter-rouge code {
+  color: var(--code-ink);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+.article-body .highlighter-rouge .k, .article-body .highlighter-rouge .kd,
+.article-body .highlighter-rouge .kn { color: #c792ea; }
+.article-body .highlighter-rouge .s, .article-body .highlighter-rouge .s1,
+.article-body .highlighter-rouge .s2 { color: #c3e88d; }
+.article-body .highlighter-rouge .c, .article-body .highlighter-rouge .c1 { color: #8b93a7; }
+.article-body .highlighter-rouge .nf, .article-body .highlighter-rouge .nx { color: #82aaff; }
+.article-body .highlighter-rouge .mi, .article-body .highlighter-rouge .m { color: #f78c6c; }
+.article-body table { border-collapse: collapse; margin: 22px 0; width: 100%; font-size: 14px; }
+.article-body th, .article-body td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+.article-body th { background: var(--accent-soft); color: var(--accent); }
+
 /* ---------- post nav ---------- */
 .post-nav {
   display: grid;
