@@ -25,21 +25,30 @@ function mountComments(path) {
   const root = el("section", { id: "comments", "aria-label": "评论" });
   main.append(root);
   root.append(el("h2", {}, ["评论"]));
-  const envId = String(window.COMMENT_ENV_ID || "").trim();
-  if (!envId) {
-    root.append(el("p", { class: "pending" }, ["评论即将开放。"]));
+
+  const cfg = window.GISCUS_CONFIG || {};
+  const categoryId = String(cfg.categoryId || "").trim();
+  if (!categoryId) {
+    root.append(el("p", { class: "pending" }, ["评论功能配置中，敬请期待。"]));
     return;
   }
-  root.append(el("div", { id: "tcomment" }));
+
+  // giscus 用 data-* 属性初始化；脚本异步加载，容器由 giscus 自行挂载
   const script = document.createElement("script");
-  script.src = "vendor/twikoo.min.js";
-  script.onload = function () {
-    window.twikoo.init({
-      envId: envId,
-      el: "#tcomment",
-      path: path,
-      lang: "zh-CN",
-    });
-  };
-  document.body.append(script);
+  script.src = "https://giscus.app/client.js";
+  script.setAttribute("data-repo", cfg.repo || "");
+  script.setAttribute("data-repo-id", cfg.repoId || "");
+  script.setAttribute("data-category", cfg.category || "General");
+  script.setAttribute("data-category-id", categoryId);
+  script.setAttribute("data-mapping", "specific");
+  script.setAttribute("data-term", path);
+  script.setAttribute("data-strict", "0");
+  script.setAttribute("data-reactions-enabled", "1");
+  script.setAttribute("data-emit-metadata", "0");
+  script.setAttribute("data-input-position", "bottom");
+  script.setAttribute("data-theme", cfg.theme || "light");
+  script.setAttribute("data-lang", cfg.lang || "zh-CN");
+  script.setAttribute("crossorigin", "anonymous");
+  script.async = true;
+  root.append(script);
 }
