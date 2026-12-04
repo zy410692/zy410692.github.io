@@ -70,9 +70,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 20;
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.brand { display: inline-flex; align-items: center; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
-.brand-dot { color: var(--accent); }
-.nav { display: flex; align-items: center; gap: 28px; }
+.nav { display: flex; align-items: center; gap: 28px; margin-left: auto; }
 .nav-link { color: var(--ink-soft); font-size: 14px; font-weight: 500; transition: color 0.15s; }
 .nav-link:hover { color: var(--accent); }
 .theme-toggle {
