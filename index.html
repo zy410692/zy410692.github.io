@@ -3,36 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>沈阳市浑南区吃喝玩乐</title>
-  <meta name="description" content="沈阳市浑南区吃喝玩乐：按标签筛选店铺小卡片，也有实测短评。">
-  <link rel="stylesheet" href="site.css?v=20261101b">
+  <title>码栈研说 · AI 时代运维开发手记</title>
+  <meta name="description" content="关注 Eval、LLM 可观测性与成本治理，把不确定的模型行为变成可度量、可追踪、可优化的工程问题。">
+  <link rel="stylesheet" href="site.css?v=20261204a">
 </head>
 <body>
-  <main class="wrap home">
-    <h1>沈阳市浑南区吃喝玩乐</h1>
-    <p class="lede">输入店名或地址筛卡片。已探店标「已探店」，没去过的标「等待博主去探店」。地址以公开信息与到店核实为准。</p>
-    <p id="demo-banner" class="demo" hidden>现在这篇是示例。换成你的文章后再发出去。</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">码栈研说<span class="brand-dot">.</span></a>
+      <nav class="nav" id="nav"></nav>
+    </div>
+  </header>
 
-    <section class="places-section" aria-label="按标签逛店">
-      <h2 class="section-title">逛店卡片</h2>
-      <label class="search-wrap" for="place-search">
-        <span class="search-label">搜店名 / 地址 / 标签</span>
-        <input id="place-search" type="search" enterkeyhint="search" autocomplete="off"
-          placeholder="例如：浑南西路、全运路、带娃、火锅" />
-      </label>
-      <div id="tag-bar" class="tag-bar" role="toolbar" aria-label="标签筛选"></div>
-      <p id="search-hint" class="search-hint" hidden></p>
-      <div id="place-cards" class="card-grid"></div>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-eyebrow">AI 时代的运维开发手记</div>
+      <h1 class="hero-title">把不确定的模型行为，<br>变成可度量的工程问题。</h1>
+      <p class="hero-lede" id="hero-lede"></p>
+      <div class="hero-topics">
+        <span>Eval 评估</span>
+        <span>LLM 可观测性</span>
+        <span>成本治理</span>
+        <span>Agent 工程</span>
+      </div>
     </section>
 
-    <section class="posts-section" aria-label="实测短评">
-      <h2 class="section-title">实测短评</h2>
-      <div id="list" class="list"></div>
+    <section class="posts-section" aria-label="文章列表">
+      <div class="section-head">
+        <h2 class="section-title">文章</h2>
+        <span class="post-count" id="post-count"></span>
+      </div>
+      <div class="filters">
+        <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="按分类筛选"></div>
+        <label class="search-wrap" for="post-search">
+          <input id="post-search" type="search" enterkeyhint="search" autocomplete="off"
+            placeholder="搜标题、标签或关键词" aria-label="搜索文章" />
+        </label>
+      </div>
+      <p id="search-hint" class="search-hint" hidden></p>
+      <div id="post-list" class="post-grid"></div>
     </section>
   </main>
-  <script src="places.js?v=20261101b"></script>
-  <script src="posts.js?v=20261101b"></script>
-  <script src="ui.js?v=20261101b"></script>
-  <script src="list.js?v=20261101b"></script>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>码栈研说 · 写下来，才算真的想清楚。</p>
+      <p class="footer-sub"><a href="https://github.com/zy410692" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="posts.js?v=20261204a"></script>
+  <script src="ui.js?v=20261204a"></script>
+  <script src="list.js?v=20261204a"></script>
 </body>
 </html>
