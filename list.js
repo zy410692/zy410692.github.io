@@ -82,7 +82,10 @@
       }
     }
     if (!items.length) {
-      list.append(el("p", { class: "empty" }, ["没有匹配的文章，换个关键词或分类试试。"]));
+      const msg = !posts.length
+        ? "文章正在整理中，稍后更新。"
+        : "没有匹配的文章，换个关键词或分类试试。";
+      list.append(el("p", { class: "empty" }, [msg]));
       return;
     }
     items.forEach(function (post) {
