@@ -1,19 +1,23 @@
 /**
  * giscus 评论配置（基于 GitHub Discussions，无需自建后端/数据库）。
  *
- * 启用步骤（只需一次）：
- *   1. 仓库 Settings → General → Features → 勾选 Discussions
- *   2. 打开 https://giscus.app/zh-CN ，按提示给仓库安装 giscus App
- *   3. 在 giscus 配置页选一个分类（建议 General），把生成的 category-id
- *      填到下面的 categoryId 里，category 填同名分类
+ * 分类 ID 由 GitHub API 查得：General = DIC_kwDOHVcI9M4DMoL8
+ * 若以后换分类，去 https://giscus.app/zh-CN 重新生成，或查仓库 discussionCategories。
  *
- * categoryId 留空时，文章页只显示「评论功能配置中」，不会报错。
+ * 注意 mapping 用 specific（而非 pathname）：本站文章都是 post.html?id=xxx，
+ * pathname 全是 /post.html，用 pathname 会让所有文章共用同一个评论区。
  */
 window.GISCUS_CONFIG = {
   repo: "zy410692/zy410692.github.io",
   repoId: "R_kgDOHVcI9A",
   category: "General",
-  categoryId: "", // ← 启用 Discussions 后填入 giscus 生成的分类 ID
-  theme: "light",
-  lang: "zh-CN"
+  categoryId: "DIC_kwDOHVcI9M4DMoL8",
+  mapping: "specific",
+  strict: "0",
+  reactionsEnabled: "1",
+  emitMetadata: "1",
+  inputPosition: "top",
+  theme: "preferred_color_scheme",
+  lang: "zh-CN",
+  loading: "lazy"
 };
