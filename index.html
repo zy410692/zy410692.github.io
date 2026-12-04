@@ -4,25 +4,32 @@ title: 码栈研说
 ---
 <main class="wrap">
   <section class="hero">
-    <div class="hero-eyebrow">AI 时代的运维开发手记</div>
-    <h1 class="hero-title">把不确定的模型行为，<br>变成可度量的工程问题。</h1>
-    <p class="hero-lede">{{ site.description }}</p>
-    <div class="hero-topics">
-      <span>Eval 评估</span>
-      <span>LLM 可观测性</span>
-      <span>成本治理</span>
-      <span>Agent 工程</span>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="hero-badge"><span class="badge-dot"></span>运维开发 · AI 工程</span>
+      <h1 class="hero-title">把不确定的模型行为，<br><span class="hero-accent">变成可度量的工程问题。</span></h1>
+      <p class="hero-lede">{{ site.description }}</p>
+      <div class="hero-topics">
+        <span>Eval 评估</span>
+        <span>LLM 可观测性</span>
+        <span>成本治理</span>
+        <span>Agent 工程</span>
+      </div>
     </div>
   </section>
 
   <section class="posts-section" aria-label="文章列表">
     <div class="section-head">
-      <h2 class="section-title">文章</h2>
-      <span class="post-count" id="post-count">共 {{ site.posts | size }} 篇</span>
+      <div>
+        <span class="section-eyebrow">写作</span>
+        <h2 class="section-title">最近文章</h2>
+      </div>
+      <span class="post-count" id="post-count">{{ site.posts | size }} 篇</span>
     </div>
     <div class="filters">
       <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="按分类筛选"></div>
       <label class="search-wrap" for="post-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
         <input id="post-search" type="search" enterkeyhint="search" autocomplete="off"
           placeholder="搜标题、标签或关键词" aria-label="搜索文章" />
       </label>
@@ -33,15 +40,18 @@ title: 码栈研说
       <a class="post-card" href="{{ post.url | relative_url }}"
          data-category="{{ post.category | default: '其他' }}"
          data-search="{{ post.title | append: ' ' | append: post.summary | append: ' ' | append: post.tags | join: ' ' | downcase }}">
-        <div class="card-meta">
+        <div class="card-top">
           <span class="cat-badge">{{ post.category | default: '其他' }}</span>
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
         </div>
         <h3 class="card-title">{{ post.title }}</h3>
         {% if post.summary %}<p class="card-summary">{{ post.summary }}</p>{% endif %}
-        {% if post.tags %}
-        <div class="card-tags">{% for tag in post.tags %}<span class="chip">{{ tag }}</span>{% endfor %}</div>
-        {% endif %}
+        <div class="card-bottom">
+          {% if post.tags %}
+          <div class="card-tags">{% for tag in post.tags %}<span class="chip">{{ tag }}</span>{% endfor %}</div>
+          {% endif %}
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </div>
       </a>
       {% endfor %}
       {% if site.posts.size == 0 %}
