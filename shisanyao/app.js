@@ -21,10 +21,14 @@ async function loadEpisodes() {
       season.episodes.forEach((ep) => {
         const card = document.createElement('article');
         card.className = 'episode';
+        const quoteHtml = ep.quote
+          ? `<blockquote class="quote">“${escapeHtml(ep.quote)}”</blockquote>`
+          : '';
         card.innerHTML = `
           <span class="no">第 ${ep.no} 期</span>
           <h3>${escapeHtml(ep.guest)}</h3>
           <p class="topic">${escapeHtml(ep.topic)}</p>
+          ${quoteHtml}
           <a class="watch" href="${playlist}" target="_blank" rel="noopener">在官方合集观看 →</a>
         `;
         grid.appendChild(card);

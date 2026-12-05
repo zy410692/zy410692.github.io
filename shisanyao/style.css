@@ -104,6 +104,17 @@ main {
 .episode h3 { font-size: 16px; margin-bottom: 6px; }
 .episode p.topic { color: var(--muted); font-size: 14px; }
 
+.episode .quote {
+  margin: 10px 0 4px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 8px;
+  color: #3c352c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .episode .watch {
   display: inline-block;
   margin-top: 12px;
