@@ -1,0 +1,10 @@
+.hero-topics { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.hero-topics span {
+  padding: 6px 15px; background: var(--accent-soft); color: var(--accent-ink);
+  border-radius: 999px; font-size: 13px; font-weight: 600;
+}
+.hero-topics a.topic-link {
+  padding: 6px 15px; background: var(--accent-soft); color: var(--accent-ink);
+  border-radius: 999px; font-size: 13px; font-weight: 600; transition: opacity 0.15s;
+}
+.hero-topics a.topic-link:hover { opacity: 0.82; }
