@@ -1,0 +1,86 @@
+[
+  {
+    "title": "#012 黎曼猜想与文明升维；从 MAGI 到字节小豆，中国 AI 的供应链优势",
+    "link": "https://nexttoken.tv/weekly/012",
+    "guid": "https://nexttoken.tv/weekly/012",
+    "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
+    "description": "从 Opus 5.6 的 3D 演示和黎曼猜想的形式化证明讨论，聊到 MAGI-2 如何进入视频创作流程，以及字节小豆如何把出行、消费和本地生活串起来。"
+  },
+  {
+    "title": "#011 Gemini 4 王者归来，GPT 6.2 全网群嘲，WorkBuddy 日活千万",
+    "link": "https://nexttoken.tv/weekly/011",
+    "guid": "https://nexttoken.tv/weekly/011",
+    "pubDate": "Fri, 20 Nov 2026 16:00:00 GMT",
+    "description": "从 GPT-6.2 与 Gemini 4 的实测分歧，聊到 DeepSeek 免费额度、WorkBuddy 千万日活，以及个人 Agent 怎样在购物、健康和日常生活里积累信任。"
+  },
+  {
+    "title": "#010 黄仁勋辞职，Fable 杀死比赛，语言即世界",
+    "link": "https://nexttoken.tv/weekly/010",
+    "guid": "https://nexttoken.tv/weekly/010",
+    "pubDate": "Sun, 15 Nov 2026 16:00:00 GMT",
+    "description": "从英伟达换帅到 Fable 5.2 做出单文件游戏，四位主理人聊 AI 让创作与复制变容易之后，人的品味、作品的价值和用户的信任从何而来。"
+  },
+  {
+    "title": "#009 DSH 大肥鱼日活 154 万，AI 游戏软件的网文化",
+    "link": "https://nexttoken.tv/weekly/009",
+    "guid": "https://nexttoken.tv/weekly/009",
+    "pubDate": "Sun, 08 Nov 2026 16:00:00 GMT",
+    "description": "从 DeepSeek Harness、大肥鱼和插件生态，到个人 Agent 与上下文积累，再到 AI 安全、游戏分发和动手实践：四位主理人聊制作门槛降低之后，创作、传播与体验怎样变化。"
+  },
+  {
+    "title": "#008 A 社上市，泡沫破裂前夜？AI 短剧之外，钱和流量都去哪儿了？",
+    "link": "https://nexttoken.tv/weekly/008",
+    "guid": "https://nexttoken.tv/weekly/008",
+    "pubDate": "Sun, 01 Nov 2026 16:00:00 GMT",
+    "description": "从 AI 公司的估值与融资，到 AI 搜索如何分配流量，再到短剧创作、科学研究和双十一购物车：四位主理人聊泡沫、价值、创意与信任。"
+  },
+  {
+    "title": "#007 DeepSeek 极速狂飙，AI 游戏新机会，AI 改造老家电",
+    "link": "https://nexttoken.tv/weekly/007",
+    "guid": "https://nexttoken.tv/weekly/007",
+    "pubDate": "Sun, 25 Oct 2026 16:00:00 GMT",
+    "description": "从 DeepSeek 提速到 AI 游戏，从旧电视改造到语音小硬件：四位主理人聊实际动手体验、Agent 工作流与安全边界。"
+  },
+  {
+    "title": "#006 AI 逆向挡不住，Grok Bot、Muse 用上头：干活还是过家家？",
+    "link": "https://nexttoken.tv/weekly/006",
+    "guid": "https://nexttoken.tv/weekly/006",
+    "pubDate": "Sun, 18 Oct 2026 16:00:00 GMT",
+    "description": "让 AI 给鼠标写一个 macOS 驱动，把手机录好的视频交给 Bot 剪辑、配素材、做封面，再拉几个影视角色组成自己的“AI 公司”——这一期，我们继续聊 Personal Agent，不过这次有了更多真正用起来的故事。"
+  },
+  {
+    "title": "#005 国庆补课：PA 大战白热化；游戏、软件、硬件，一切都将开源？",
+    "link": "https://nexttoken.tv/weekly/005",
+    "guid": "https://nexttoken.tv/weekly/005",
+    "pubDate": "Wed, 07 Oct 2026 16:00:00 GMT",
+    "description": "国庆假期，Personal Agent 成了我们的共同话题。我们从 Dots 放进 Codex 后的上手体验、记忆与云电脑权限聊起，讨论 Agent 应该是助理还是数字分身；再聊 Instinct 的订房和商旅模式，以及邮箱、微信与 RSS 的信息开放差异。"
+  },
+  {
+    "title": "#004 Opus 5.5 越界，Muse 爆火，以及中国到底有没有 AI 产品经理？",
+    "link": "https://nexttoken.tv/weekly/004",
+    "guid": "https://nexttoken.tv/weekly/004",
+    "pubDate": "Sat, 26 Sep 2026 16:00:00 GMT",
+    "description": "模型开始抢剪辑师的活，Agent 开始替普通人办事，留给产品经理的工作到底是什么？从 Opus 5.5 的创作能力、Muse 的日常体验，聊到创业、分发与信任。"
+  },
+  {
+    "title": "#003 火线解读 Jev 新范式；用 Agent 还得买带鱼屏？",
+    "link": "https://nexttoken.tv/weekly/003",
+    "guid": "https://nexttoken.tv/weekly/003",
+    "pubDate": "Sun, 20 Sep 2026 16:00:00 GMT",
+    "description": "从 Jev 的高频判断，聊到多模态、小模型和代码配乐，再到 Agent 的屏幕、硬盘、账号与数据边界。工具越能干，真实工作现场的新问题越具体。"
+  },
+  {
+    "title": "Weekly #002｜iPhone Duo 发布，Astra 会用电脑就算 AGI 吗？",
+    "link": "https://nexttoken.tv/weekly/002",
+    "guid": "https://nexttoken.tv/weekly/002",
+    "pubDate": "Sat, 12 Sep 2026 16:00:00 GMT",
+    "description": "会用电脑、能完成任务，就算 AGI 吗？从真实工作流到折叠屏交互，四位主理人聊模型能力、人的判断与创作实践。"
+  },
+  {
+    "title": "Weekly #001｜大模型进入“斩杀线”大战，Token 就是新货币",
+    "link": "https://nexttoken.tv/weekly/001",
+    "guid": "https://nexttoken.tv/weekly/001",
+    "pubDate": "Thu, 03 Sep 2026 16:00:00 GMT",
+    "description": "从 GLM-5.3 Flash、MiniMax H3，到 WorkBuddy、AI 硬件与 Hugging Face 收购话题；四位联合主理人沿着一周新闻，聊模型成本、原厂 Agent、AI 应用回暖，以及每个人都必须闭环的 AI 原生组织。"
+  }
+]
