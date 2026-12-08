@@ -5,7 +5,7 @@ layout: default
   <section class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-inner">
-      <span class="hero-badge"><span class="badge-dot"></span>运维开发 · AI 工程</span>
+      <span class="hero-badge"><span class="badge-dot"></span>AI 工程 · Eval · 可观测性</span>
       <h1 class="hero-title">把不确定的模型行为，<br><span class="hero-accent">变成可度量的工程问题。</span></h1>
       <p class="hero-lede">{{ site.description }}</p>
       <div class="hero-topics">
@@ -13,10 +13,54 @@ layout: default
         <span>LLM 可观测性</span>
         <span>成本治理</span>
         <span>Agent 工程</span>
-        <a class="topic-link" style="padding:6px 15px;background:var(--accent-soft);color:var(--accent-ink);border-radius:999px;font-size:13px;font-weight:600;" href="{{ '/shisanyao/' | relative_url }}">十三邀</a>
-        <a class="topic-link" style="padding:6px 15px;background:var(--accent-soft);color:var(--accent-ink);border-radius:999px;font-size:13px;font-weight:600;" href="{{ '/shenyang/' | relative_url }}">沈阳 · 浑南地点</a>
-        <a class="topic-link" style="padding:6px 15px;background:var(--accent-soft);color:var(--accent-ink);border-radius:999px;font-size:13px;font-weight:600;" href="{{ '/nexttoken/' | relative_url }}">NextToken</a>
       </div>
+    </div>
+  </section>
+
+  <section class="topics-section" aria-label="专题标签">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow">专题</span>
+        <h2 class="section-title">全部标签</h2>
+      </div>
+      <span class="post-count">4 个专题</span>
+    </div>
+    <div class="topics-grid">
+      <a class="topic-card" href="{{ '/shisanyao/' | relative_url }}">
+        <div class="topic-card-top">
+          <span class="topic-slug">shisanyao</span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </div>
+        <h3 class="topic-card-title">十三邀</h3>
+        <p class="topic-card-desc">许知远主持，各季嘉宾、主题与观点摘要的公开整理。</p>
+      </a>
+
+      <a class="topic-card" href="{{ '/ertong/' | relative_url }}">
+        <div class="topic-card-top">
+          <span class="topic-slug">ertong</span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </div>
+        <h3 class="topic-card-title">儿童动画</h3>
+        <p class="topic-card-desc">布鲁伊、嗨道奇、冰河世纪，以及孩子的每周课程安排。</p>
+      </a>
+
+      <a class="topic-card" href="{{ '/shenyang/' | relative_url }}">
+        <div class="topic-card-top">
+          <span class="topic-slug">shenyang</span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </div>
+        <h3 class="topic-card-title">沈阳 · 浑南</h3>
+        <p class="topic-card-desc">浑南常用地点整理，方便随时查找。</p>
+      </a>
+
+      <a class="topic-card" href="{{ '/nexttoken/' | relative_url }}">
+        <div class="topic-card-top">
+          <span class="topic-slug">nexttoken</span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </div>
+        <h3 class="topic-card-title">NextToken</h3>
+        <p class="topic-card-desc">「词元之外」播客节目索引：AI 技术、产品、创业与创作。</p>
+      </a>
     </div>
   </section>
 

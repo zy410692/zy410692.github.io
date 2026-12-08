@@ -22,8 +22,16 @@ h1{font-size:28px;margin-bottom:8px;letter-spacing:-0.02em;}
 .map{display:inline-block;margin-top:14px;font-size:14px;color:var(--accent);text-decoration:none;}
 .map:hover{text-decoration:underline;}
 </style>
+<link rel="stylesheet" href="../effects.css">
 </head>
 <body>
+<div class="ambient" aria-hidden="true">
+  <span class="orb orb-one"></span>
+  <span class="orb orb-two"></span>
+  <span class="mesh"></span>
+</div>
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 <div class="wrap">
 <a class="back" href="../">← 返回主页</a>
 <h1>沈阳 · 浑南常用地点</h1>
@@ -135,5 +143,6 @@ h1{font-size:28px;margin-bottom:8px;letter-spacing:-0.02em;}
 </article>
 </div>
 </div>
+<script src="../effects.js"></script>
 </body>
 </html>

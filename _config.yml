@@ -1,5 +1,5 @@
-title: 运维开发手记
-description: AI 时代的运维开发手记，关注 Eval、LLM 可观测性与成本治理。
+title: AI 工程手记
+description: 关于 Eval、LLM 可观测性、成本治理与 Agent 工程的实践手记。
 url: https://zy410692.github.io
 baseurl: ""
 markdown: kramdown

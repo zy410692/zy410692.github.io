@@ -5,8 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NextToken · 词元之外节目索引</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="effects.css">
 </head>
 <body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="mesh"></span>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
   <div class="wrap">
     <a class="back" href="../">← 返回主页</a>
 
@@ -36,5 +45,6 @@
   </div>
 
   <script src="app.js"></script>
+  <script src="effects.js"></script>
 </body>
 </html>

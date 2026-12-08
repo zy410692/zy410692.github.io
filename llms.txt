@@ -1,0 +1,24 @@
+# AI 工程手记
+
+> 关于 Eval、LLM 可观测性、成本治理与 Agent 工程的实践手记。也是作者 personal agent 的长期语料：写下来的东西，会被检索、引用、接着往下想。
+
+## 主要页面
+
+- [首页](https://zy410692.github.io/)
+- [关于](https://zy410692.github.io/about.html)
+- [ertong / 儿童动画](https://zy410692.github.io/ertong/)
+  - 收录布鲁伊、嗨！道奇、冰河世纪，以及每周课程：周一绘本课、周二晚上绘画课、周四晚上乐高课。
+- [shisanyao / 十三邀](https://zy410692.github.io/shisanyao/)
+  - 许知远主持，各季嘉宾、主题与观点摘要的公开整理。
+- [shenyang / 沈阳 · 浑南](https://zy410692.github.io/shenyang/)
+  - 浑南常用地点整理。
+- [nexttoken / NextToken](https://zy410692.github.io/nexttoken/)
+  - 「词元之外」播客节目索引：AI 技术、产品、创业与创作。
+
+主页「全部标签」板块以拼音 slug（shisanyao、ertong、shenyang、nexttoken）集中展示以上所有专题入口。
+
+## 文章
+
+- [Eval 2026-12-04 golden set 里挂掉的 18%，我按四类归因后该怎么修](https://zy410692.github.io/posts/2026/12/04/eval-failure-analysis.html)
+  - 主题: Eval, DeepSeek, 日志分析, Python
+  - 摘要: 通过率 82% 不是终点，把失败的 18% 拆成四类，才知道下一步该改 prompt 还是改数据。

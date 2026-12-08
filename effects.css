@@ -1,0 +1,166 @@
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ambient .orb {
+  position: absolute;
+  width: 46vw;
+  height: 46vw;
+  min-width: 340px;
+  min-height: 340px;
+  border-radius: 50%;
+  filter: blur(86px);
+  opacity: 0.18;
+  will-change: transform;
+  animation: orb-drift 20s ease-in-out infinite alternate;
+}
+.ambient .orb-one {
+  top: -18vw;
+  left: -8vw;
+  background: var(--accent);
+}
+.ambient .orb-two {
+  right: -12vw;
+  top: 8vh;
+  background: var(--accent-2, var(--accent));
+  animation-delay: -7s;
+  animation-duration: 24s;
+}
+.ambient .mesh {
+  position: absolute;
+  inset: -20%;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--line-strong, var(--line)) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--line-strong, var(--line)) 45%, transparent) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 0%, transparent 72%);
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 0%, transparent 72%);
+  opacity: 0.32;
+  animation: mesh-shift 32s linear infinite;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  z-index: 60;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2, var(--accent)), #22d3ee);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 45%, transparent);
+  will-change: transform;
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 320px;
+  height: 320px;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-50%, -50%, 0);
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 11%, transparent), transparent 68%);
+  mix-blend-mode: soft-light;
+  transition: opacity 0.5s ease;
+  will-change: left, top;
+}
+.cursor-glow.is-on { opacity: 1; }
+
+.hero-glow { animation: glow-pulse 9s ease-in-out infinite alternate; }
+.hero-accent {
+  background-size: 220% auto;
+  animation: text-shimmer 8s linear infinite;
+}
+.nav-link { position: relative; }
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -6px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transition: right 0.3s var(--ease-out);
+}
+.nav-link:hover::after { right: 0; }
+.theme-toggle svg { transition: transform 0.45s var(--ease-out), opacity 0.3s ease; }
+.theme-toggle:hover svg { transform: rotate(16deg) scale(1.08); }
+
+.post-card,
+.card,
+.episode {
+  position: relative;
+  overflow: hidden;
+}
+.post-card::after,
+.card::after,
+.episode::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    120deg,
+    transparent 32%,
+    color-mix(in srgb, var(--accent) 12%, transparent) 50%,
+    transparent 68%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.85s var(--ease-out);
+}
+.post-card:hover::after,
+.card:hover::after,
+.episode:hover::after { transform: translateX(120%); }
+
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.75s var(--ease-out),
+    transform 0.75s var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes orb-drift {
+  0% { transform: translate3d(-5%, -4%, 0) scale(1); }
+  100% { transform: translate3d(7%, 5%, 0) scale(1.15); }
+}
+@keyframes mesh-shift {
+  to { background-position: 64px 64px; }
+}
+@keyframes glow-pulse {
+  0% { opacity: 0.65; transform: translateX(-50%) scale(0.94); }
+  100% { opacity: 1; transform: translateX(-50%) scale(1.08); }
+}
+@keyframes text-shimmer {
+  to { background-position: 220% center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html.js .reveal { opacity: 1; transform: none; }
+  .cursor-glow { display: none; }
+}

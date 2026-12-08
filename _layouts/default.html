@@ -6,9 +6,18 @@
   <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/effects.css' | relative_url }}">
   <script src="{{ '/theme.js' | relative_url }}"></script>
 </head>
 <body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="mesh"></span>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="wrap header-inner">
       <nav class="nav">
@@ -28,8 +37,10 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>写下来，才算真的想清楚。</p>
-      <p class="footer-sub"><a href="https://github.com/zy410692" target="_blank" rel="noopener">GitHub</a><span class="footer-dot">·</span>AI 时代的运维开发手记</p>
+      <p class="footer-sub"><a href="https://github.com/zy410692" target="_blank" rel="noopener">GitHub</a><span class="footer-dot">·</span>AI 工程手记<span class="footer-dot">·</span><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></p>
     </div>
   </footer>
+
+  <script src="{{ '/effects.js' | relative_url }}"></script>
 </body>
 </html>
