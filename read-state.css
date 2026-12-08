@@ -1,0 +1,44 @@
+.filter-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.read-hide-btn,
+.restore-read-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.read-hide-btn:hover,
+.restore-read-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.article-read-btn {
+  margin: 18px 0 0;
+}
+
+@media (max-width: 640px) {
+  .filter-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

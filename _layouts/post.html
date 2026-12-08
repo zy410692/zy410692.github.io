@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<main class="wrap">
+<main class="wrap" data-post-url="{{ page.url | relative_url }}">
   <article class="article">
     <a class="back-link" href="{{ '/' | relative_url }}">← 返回文章列表</a>
 
@@ -18,6 +18,8 @@ layout: default
       {% for tag in page.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
     </div>
     {% endif %}
+
+    <button class="read-hide-btn article-read-btn" type="button" data-read-hide-article>看完了，回到列表并隐藏</button>
 
     <div class="article-body">
       {{ content }}
@@ -60,3 +62,6 @@ layout: default
     </section>
   </article>
 </main>
+
+<link rel="stylesheet" href="{{ '/read-state.css' | relative_url }}">
+<script src="{{ '/read-state.js' | relative_url }}"></script>

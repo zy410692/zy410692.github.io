@@ -35,7 +35,8 @@
       const okCat = activeCategory === "全部" || (card.dataset.category || "其他") === activeCategory;
       const haystack = card.dataset.search || "";
       const okQuery = parts.every(function (p) { return haystack.indexOf(p) !== -1; });
-      const visible = okCat && okQuery;
+      const hidden = window.BlogReadState && window.BlogReadState.isHidden(card.dataset.postId);
+      const visible = okCat && okQuery && !hidden;
       card.style.display = visible ? "" : "none";
       if (visible) shown++;
     });
@@ -49,6 +50,8 @@
       }
     }
   }
+
+  window.addEventListener("blog:read-state-changed", apply);
 
   const params = new URLSearchParams(location.search);
   const q0 = params.get("q");
