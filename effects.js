@@ -130,7 +130,7 @@
   function setupCardTilt() {
     if (!window.matchMedia("(pointer: fine)").matches) return;
 
-    var cards = document.querySelectorAll("#post-list .post-card, .card, .episode, .topic-card");
+    var cards = document.querySelectorAll("#post-list .post-card, .card, .episode");
     Array.prototype.forEach.call(cards, function (card) {
       card.addEventListener("pointermove", function (event) {
         var rect = card.getBoundingClientRect();
