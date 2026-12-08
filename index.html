@@ -41,4 +41,44 @@ layout: default
     </div>
   </section>
 
+  <section class="posts-section" aria-label="通识科普文章">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow">Reading Notes</span>
+        <h2 class="section-title">通识预读笔记</h2>
+      </div>
+      <span class="post-count">{{ site.posts | size }} 篇笔记</span>
+    </div>
+
+    <div class="filters">
+      <div class="filter-tabs" id="category-tabs"></div>
+      <div class="search-wrap">
+        <input id="post-search" type="search" placeholder="搜索标题、标签或摘要" aria-label="搜索文章">
+      </div>
+    </div>
+    <p class="search-hint" id="search-hint" hidden></p>
+
+    <div class="post-grid" id="post-list">
+      {% for post in site.posts %}
+      {% assign search_text = post.title | append: ' ' | append: post.summary | append: ' ' | append: post.tags | join: ' ' %}
+      <article class="post-card" data-category="{{ post.category | default: '其他' }}" data-search="{{ search_text | downcase }}">
+        <div class="card-top">
+          <span class="cat-badge">{{ post.category | default: '其他' }}</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+        </div>
+        <h3 class="card-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="card-summary">{{ post.summary }}</p>
+        <div class="card-bottom">
+          <div class="card-tags">
+            {% for tag in post.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
+            {% if post.minutes_to_read %}<span class="chip">约 {{ post.minutes_to_read }} 分钟</span>{% endif %}
+          </div>
+          <span class="card-arrow">→</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
 </main>
+
+<script src="{{ '/list.js' | relative_url }}"></script>
