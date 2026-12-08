@@ -1,4 +1,4 @@
-# AI 工程手记
+# Eval · LLM 可观测性 · Agent 工程
 
 > 关于 Eval、LLM 可观测性、成本治理与 Agent 工程的实践手记。也是作者 personal agent 的长期语料：写下来的东西，会被检索、引用、接着往下想。
 
